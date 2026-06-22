@@ -1,0 +1,140 @@
+/* Classic, traditional theme inspired by Pittsburgh Steelers colors */
+:root {
+    --steelers-black: #101820;
+    --steelers-yellow: #FFB612;
+    --bg-color: #f8f9fa;
+    --text-dark: #333333;
+    --text-light: #ffffff;
+    --card-bg: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.page-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    min-height: 100vh;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: var(--steelers-black);
+    color: var(--steelers-yellow);
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-bottom: 6px solid var(--steelers-yellow);
+}
+
+.header h1 {
+    font-family: 'Merriweather', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.header-stripes {
+    display: flex;
+    height: 12px;
+    width: 100%;
+}
+
+.stripe {
+    flex: 1;
+}
+
+.stripe.yellow { background-color: var(--steelers-yellow); }
+.stripe.black { background-color: var(--steelers-black); }
+
+.content {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 350px; /* Reduced for the logo */
+    height: auto;
+    margin-bottom: 2rem;
+}
+
+.tribute-card {
+    background-color: var(--card-bg);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+}
+
+.name {
+    font-family: 'Merriweather', serif;
+    font-size: 2rem;
+    color: var(--steelers-black);
+    margin-bottom: 1rem;
+}
+
+.divider {
+    width: 100px;
+    height: 4px;
+    background-color: var(--steelers-yellow);
+    margin: 0 auto 1.5rem auto;
+}
+
+.message {
+    font-size: 1.2rem;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+    font-family: 'Merriweather', serif;
+    font-style: italic;
+}
+
+.closing {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--steelers-black);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer {
+    background-color: var(--steelers-black);
+    padding: 1rem;
+    text-align: center;
+    color: var(--text-light);
+    margin-top: auto;
+}
+
+.footer p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+    .name {
+        font-size: 1.6rem;
+    }
+    .message {
+        font-size: 1.1rem;
+    }
+}
